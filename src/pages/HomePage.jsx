@@ -1,5 +1,6 @@
 import React from "react";
 import CollectOffers from "../components/home/collectOffers/CollectOffers";
+import Discounts from "../components/home/discounts/Discounts";
 import HeroSlider from "../components/home/hero-slider/HeroSlider";
 import SellOnBrand from "../components/home/sellOnBrand/SellOnBrand";
 import TopBrandCoupons from "../components/home/topBrand/TopBrandCoupons";
@@ -24,6 +25,9 @@ const HomePage = () => {
         className="my-32 bg-blend-overlay bg-center bg-fixed"
       >
         <CollectOffers />
+      </section>
+      <section className="max-w-7xl mx-auto my-32">
+        <Discounts />
       </section>
     </main>
   );

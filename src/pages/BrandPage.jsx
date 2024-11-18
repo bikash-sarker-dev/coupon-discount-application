@@ -1,7 +1,16 @@
 import React from "react";
+import BrandInfo from "../components/Brand/BrandInfo/BrandInfo";
+import PageTitleName from "../components/pageTitle/PageTitleName";
 
 const BrandPage = () => {
-  return <div>BrandPage</div>;
+  return (
+    <main>
+      <PageTitleName />
+      <section>
+        <BrandInfo />
+      </section>
+    </main>
+  );
 };
 
 export default BrandPage;

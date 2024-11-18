@@ -20,6 +20,7 @@ const router = createBrowserRouter([
       {
         path: "/brand",
         element: <BrandPage />,
+        loader: () => fetch("/couponData.json"),
       },
       {
         path: "/profile",

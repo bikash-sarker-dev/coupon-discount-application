@@ -1,0 +1,26 @@
+import React from "react";
+import { useLoaderData } from "react-router-dom";
+import CardDiscount from "./CardDiscount";
+
+const Discounts = () => {
+  const couponData = useLoaderData();
+
+  return (
+    <div>
+      <div className="head text-center">
+        <h2 className="font-bold text-4xl my-3">Discounts</h2>
+        <p className="text-gray-500 max-w-xl mx-auto my-2">
+          your flights, smartPhone, footwear, electronics and everything anviled
+          online.
+        </p>
+      </div>
+      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5 my-12">
+        {couponData.map((discount) => (
+          <CardDiscount discount={discount} key={discount._id} />
+        ))}
+      </div>
+    </div>
+  );
+};
+
+export default Discounts;
