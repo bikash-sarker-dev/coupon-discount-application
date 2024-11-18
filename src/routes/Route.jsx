@@ -1,0 +1,43 @@
+import { createBrowserRouter } from "react-router-dom";
+import RootLayout from "../layouts/RootLayout";
+import AboutDevPage from "../pages/AboutDevPage";
+import BrandPage from "../pages/BrandPage";
+import HomePage from "../pages/HomePage";
+import LoginPage from "../pages/LoginPage";
+import MyProfilePage from "../pages/MyProfilePage";
+import RegisterPage from "../pages/RegisterPage";
+
+const router = createBrowserRouter([
+  {
+    path: "/",
+    element: <RootLayout />,
+    children: [
+      {
+        path: "/",
+        element: <HomePage />,
+      },
+      {
+        path: "/brand",
+        element: <BrandPage />,
+      },
+      {
+        path: "/profile",
+        element: <MyProfilePage />,
+      },
+      {
+        path: "/about",
+        element: <AboutDevPage />,
+      },
+      {
+        path: "/login",
+        element: <LoginPage />,
+      },
+      {
+        path: "/register",
+        element: <RegisterPage />,
+      },
+    ],
+  },
+]);
+
+export default router;

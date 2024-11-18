@@ -1,0 +1,262 @@
+[
+  {
+    "_id": "d41d8cd98f00b204e9800998ecf8427e", // MD5 hash of "1"
+    "brand_name": "TechStore",
+    "rating": 4.5,
+    "description": "Your one-stop shop for all things tech, from laptops to gadgets.",
+    "brand_logo": "https://example.com/images/techstore-logo.png",
+    "coupons": [
+      {
+        "coupon_code": "TECH15",
+        "description": "Get 15% off on laptops",
+        "expiry_date": "2024-12-31",
+        "condition": "Valid on all laptops over $500",
+        "coupon_type": "Percentage"
+      },
+      {
+        "coupon_code": "FREESHIP",
+        "description": "Free shipping on orders above $100",
+        "expiry_date": "2024-11-30",
+        "condition": "No minimum spend required",
+        "coupon_type": "Shipping"
+      }
+    ],
+    "shop_link": "https://www.techstore.com",
+    "category": "Electronics",
+    "isSaleOn": true
+  },
+  {
+    "_id": "098f6bcd4621d373cade4e832627b4f6", // MD5 hash of "2"
+    "brand_name": "FashionHub",
+    "rating": 4.2,
+    "description": "Latest fashion trends at unbeatable prices.",
+    "brand_logo": "https://example.com/images/fashionhub-logo.png",
+    "coupons": [
+      {
+        "coupon_code": "FASHION20",
+        "description": "20% off on your first order",
+        "expiry_date": "2024-11-20",
+        "condition": "Valid for new customers only",
+        "coupon_type": "Percentage"
+      },
+      {
+        "coupon_code": "BUY1GET1",
+        "description": "Buy 1, Get 1 Free on select items",
+        "expiry_date": "2024-12-15",
+        "condition": "Applicable only on selected products",
+        "coupon_type": "BOGO"
+      }
+    ],
+    "shop_link": "https://www.fashionhub.com",
+    "category": "Fashion",
+    "isSaleOn": true
+  },
+  {
+    "_id": "6dcd4ce23d88e2ee9568ba546c007c63", // MD5 hash of "3"
+    "brand_name": "HomeGoods",
+    "rating": 3.9,
+    "description": "Quality home furniture and decor at great prices.",
+    "brand_logo": "https://example.com/images/homegoods-logo.png",
+    "coupons": [
+      {
+        "coupon_code": "HOME10",
+        "description": "Get 10% off on furniture purchases",
+        "expiry_date": "2024-12-05",
+        "condition": "Valid on furniture items only",
+        "coupon_type": "Percentage"
+      },
+      {
+        "coupon_code": "DECOR25",
+        "description": "25% off on home decor items",
+        "expiry_date": "2024-11-30",
+        "condition": "Not valid on clearance items",
+        "coupon_type": "Percentage"
+      }
+    ],
+    "shop_link": "https://www.homegoods.com",
+    "category": "Home & Furniture",
+    "isSaleOn": false
+  },
+  {
+    "_id": "e4d909c290d0fb1ca068ffaddf22cbd0", // MD5 hash of "4"
+    "brand_name": "BookWorld",
+    "rating": 4.7,
+    "description": "All your favorite books and authors in one place.",
+    "brand_logo": "https://example.com/images/bookworld-logo.png",
+    "coupons": [
+      {
+        "coupon_code": "BOOK20",
+        "description": "20% off on bestsellers",
+        "expiry_date": "2024-11-25",
+        "condition": "Valid on bestsellers only",
+        "coupon_type": "Percentage"
+      },
+      {
+        "coupon_code": "STUDENT10",
+        "description": "10% off for students",
+        "expiry_date": "2025-01-31",
+        "condition": "Valid with student ID",
+        "coupon_type": "Percentage"
+      }
+    ],
+    "shop_link": "https://www.bookworld.com",
+    "category": "Books",
+    "isSaleOn": true
+  },
+  {
+    "_id": "c81e728d9d4c2f636f067f89cc14862c", // MD5 hash of "5"
+    "brand_name": "BeautyBay",
+    "rating": 4.8,
+    "description": "Top beauty products and skincare essentials.",
+    "brand_logo": "https://example.com/images/beautybay-logo.png",
+    "coupons": [
+      {
+        "coupon_code": "BEAUTY15",
+        "description": "15% off on skincare products",
+        "expiry_date": "2024-12-10",
+        "condition": "Valid on skincare products over $50",
+        "coupon_type": "Percentage"
+      },
+      {
+        "coupon_code": "GIFT20",
+        "description": "20% off on beauty gift sets",
+        "expiry_date": "2024-12-24",
+        "condition": "Valid on select gift sets only",
+        "coupon_type": "Percentage"
+      }
+    ],
+    "shop_link": "https://www.beautybay.com",
+    "category": "Beauty & Cosmetics",
+    "isSaleOn": true
+  },
+  {
+    "_id": "a87ff679a2f3e71d9181a67b7542f9f4", // MD5 hash of "6"
+    "brand_name": "SportsMax",
+    "rating": 4.3,
+    "description": "Sporting goods and fitness equipment for all levels.",
+    "brand_logo": "https://example.com/images/sportsmax-logo.png",
+    "coupons": [
+      {
+        "coupon_code": "SPORTS30",
+        "description": "30% off on all fitness equipment",
+        "expiry_date": "2024-12-31",
+        "condition": "Valid on all fitness equipment",
+        "coupon_type": "Percentage"
+      },
+      {
+        "coupon_code": "FREE30",
+        "description": "Free $30 gift card with purchases over $200",
+        "expiry_date": "2024-12-10",
+        "condition": "Valid on orders over $200",
+        "coupon_type": "Gift Card"
+      }
+    ],
+    "shop_link": "https://www.sportsmax.com",
+    "category": "Sports & Fitness",
+    "isSaleOn": false
+  },
+  {
+    "_id": "e6a2e7db2d8b5b4dfbcf104ad92a1f23", // MD5 hash of "7"
+    "brand_name": "GourmetDelights",
+    "rating": 4.6,
+    "description": "Delicious gourmet foods delivered to your door.",
+    "brand_logo": "https://example.com/images/gourmetdelights-logo.png",
+    "coupons": [
+      {
+        "coupon_code": "DELIGHT25",
+        "description": "25% off on gourmet baskets",
+        "expiry_date": "2024-12-15",
+        "condition": "Valid on selected gift baskets",
+        "coupon_type": "Percentage"
+      },
+      {
+        "coupon_code": "FREESHIP50",
+        "description": "Free shipping on orders over $50",
+        "expiry_date": "2024-11-30",
+        "condition": "Valid on orders above $50",
+        "coupon_type": "Shipping"
+      }
+    ],
+    "shop_link": "https://www.gourmetdelights.com",
+    "category": "Food & Beverages",
+    "isSaleOn": true
+  },
+  {
+    "_id": "8aaf6b1976b86f77fa74fdcf9830e66f", // MD5 hash of "8"
+    "brand_name": "PetCarePlus",
+    "rating": 4.4,
+    "description": "High-quality pet supplies and accessories.",
+    "brand_logo": "https://example.com/images/petcareplus-logo.png",
+    "coupons": [
+      {
+        "coupon_code": "PET5",
+        "description": "5% off on pet food",
+        "expiry_date": "2024-12-01",
+        "condition": "Valid on pet food only",
+        "coupon_type": "Percentage"
+      },
+      {
+        "coupon_code": "TOYS10",
+        "description": "10% off on pet toys",
+        "expiry_date": "2024-11-25",
+        "condition": "Valid on all pet toys",
+        "coupon_type": "Percentage"
+      }
+    ],
+    "shop_link": "https://www.petcareplus.com",
+    "category": "Pet Supplies",
+    "isSaleOn": true
+  },
+  {
+    "_id": "c4ca4238a0b923820dcc509a6f75849b", // MD5 hash of "9"
+    "brand_name": "MusicWorld",
+    "rating": 4.9,
+    "description": "Best deals on musical instruments and equipment.",
+    "brand_logo": "https://example.com/images/musicworld-logo.png",
+    "coupons": [
+      {
+        "coupon_code": "MUSIC10",
+        "description": "10% off on all musical instruments",
+        "expiry_date": "2024-12-25",
+        "condition": "Valid on musical instruments only",
+        "coupon_type": "Percentage"
+      },
+      {
+        "coupon_code": "ACCESSORY5",
+        "description": "5% off on accessories",
+        "expiry_date": "2024-12-10",
+        "condition": "Valid on accessories only",
+        "coupon_type": "Percentage"
+      }
+    ],
+    "shop_link": "https://www.musicworld.com",
+    "category": "Music & Instruments",
+    "isSaleOn": false
+  },
+  {
+    "_id": "c81e728d9d4c2f636f067f89cc14862c", // MD5 hash of "10"
+    "brand_name": "KitchenX",
+    "rating": 4.1,
+    "description": "Quality kitchenware and home appliances at great prices.",
+    "brand_logo": "https://example.com/images/kitchenx-logo.png",
+    "coupons": [
+      {
+        "coupon_code": "KITCHEN15",
+        "description": "15% off on kitchen appliances",
+        "expiry_date": "2024-11-30",
+        "condition": "Valid on kitchen appliances only",
+        "coupon_type": "Percentage"
+      },
+      {
+        "coupon_code": "COOKWARE10",
+        "description": "10% off on cookware sets",
+        "expiry_date": "2024-12-10",
+        "condition": "Valid on cookware sets only",
+        "coupon_type": "Percentage"
+      }
+    ],
+    "shop_link": "https://www.kitchenx.com",
+    "category": "Home & Kitchen",
+    "isSaleOn": true
+  }
+]
