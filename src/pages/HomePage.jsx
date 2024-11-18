@@ -8,7 +8,7 @@ const HomePage = () => {
       <section>
         <HeroSlider />
       </section>
-      <section className="max-w-7xl mx-auto my-24">
+      <section className="max-w-7xl mx-auto my-32">
         <TopBrandCoupons />
       </section>
     </main>

@@ -11,12 +11,11 @@ const router = createBrowserRouter([
   {
     path: "/",
     element: <RootLayout />,
-
     children: [
       {
         path: "/",
         element: <HomePage />,
-        loader: () => fetch("couponData.json").then((res) => res.json),
+        loader: () => fetch("/couponData.json"),
       },
       {
         path: "/brand",

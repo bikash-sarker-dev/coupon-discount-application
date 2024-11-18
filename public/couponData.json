@@ -1,6 +1,6 @@
 [
   {
-    "_id": "d41d8cd98f00b204e9800998ecf8427e", // MD5 hash of "1"
+    "_id": "d41d8cd98f00b204e9800998ecf8427e",
     "brand_name": "TechStore",
     "rating": 4.5,
     "description": "Your one-stop shop for all things tech, from laptops to gadgets.",
@@ -26,7 +26,7 @@
     "isSaleOn": true
   },
   {
-    "_id": "098f6bcd4621d373cade4e832627b4f6", // MD5 hash of "2"
+    "_id": "098f6bcd4621d373cade4e832627b4f6",
     "brand_name": "FashionHub",
     "rating": 4.2,
     "description": "Latest fashion trends at unbeatable prices.",
@@ -52,7 +52,7 @@
     "isSaleOn": true
   },
   {
-    "_id": "6dcd4ce23d88e2ee9568ba546c007c63", // MD5 hash of "3"
+    "_id": "6dcd4ce23d88e2ee9568ba546c007c63",
     "brand_name": "HomeGoods",
     "rating": 3.9,
     "description": "Quality home furniture and decor at great prices.",
@@ -78,7 +78,7 @@
     "isSaleOn": false
   },
   {
-    "_id": "e4d909c290d0fb1ca068ffaddf22cbd0", // MD5 hash of "4"
+    "_id": "e4d909c290d0fb1ca068ffaddf22cbd0",
     "brand_name": "BookWorld",
     "rating": 4.7,
     "description": "All your favorite books and authors in one place.",
@@ -104,7 +104,7 @@
     "isSaleOn": true
   },
   {
-    "_id": "c81e728d9d4c2f636f067f89cc14862c", // MD5 hash of "5"
+    "_id": "c81e728d9d4c2f636f067f89cc14862c",
     "brand_name": "BeautyBay",
     "rating": 4.8,
     "description": "Top beauty products and skincare essentials.",
@@ -130,7 +130,8 @@
     "isSaleOn": true
   },
   {
-    "_id": "a87ff679a2f3e71d9181a67b7542f9f4", // MD5 hash of "6"
+    "_id": "a87ff679a2f3e71d9181a67b7542f9f4",
+
     "brand_name": "SportsMax",
     "rating": 4.3,
     "description": "Sporting goods and fitness equipment for all levels.",
@@ -156,7 +157,7 @@
     "isSaleOn": false
   },
   {
-    "_id": "e6a2e7db2d8b5b4dfbcf104ad92a1f23", // MD5 hash of "7"
+    "_id": "e6a2e7db2d8b5b4dfbcf104ad92a1f23",
     "brand_name": "GourmetDelights",
     "rating": 4.6,
     "description": "Delicious gourmet foods delivered to your door.",
@@ -182,7 +183,8 @@
     "isSaleOn": true
   },
   {
-    "_id": "8aaf6b1976b86f77fa74fdcf9830e66f", // MD5 hash of "8"
+    "_id": "8aaf6b1976b86f77fa74fdcf9830e66f",
+
     "brand_name": "PetCarePlus",
     "rating": 4.4,
     "description": "High-quality pet supplies and accessories.",
@@ -208,7 +210,7 @@
     "isSaleOn": true
   },
   {
-    "_id": "c4ca4238a0b923820dcc509a6f75849b", // MD5 hash of "9"
+    "_id": "c4ca4238a0b923820dcc509a6f75849b",
     "brand_name": "MusicWorld",
     "rating": 4.9,
     "description": "Best deals on musical instruments and equipment.",
@@ -234,7 +236,7 @@
     "isSaleOn": false
   },
   {
-    "_id": "c81e728d9d4c2f636f067f89cc14862c", // MD5 hash of "10"
+    "_id": "c81e728d9d4c2f636f067f89cc14861c",
     "brand_name": "KitchenX",
     "rating": 4.1,
     "description": "Quality kitchenware and home appliances at great prices.",

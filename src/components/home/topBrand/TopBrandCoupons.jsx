@@ -1,6 +1,11 @@
 import React from "react";
+import Marquee from "react-fast-marquee";
+import { useLoaderData } from "react-router-dom";
+import BrandLogoShow from "./BrandLogoShow";
 
 const TopBrandCoupons = () => {
+  const couponData = useLoaderData();
+  console.log(couponData);
   return (
     <div>
       <div className="head text-center">
@@ -10,6 +15,15 @@ const TopBrandCoupons = () => {
           your flights,smartPhone, footwear, electronics and everything anviled
           online. save biggest with coupons and discount offers{" "}
         </p>
+      </div>
+      <div className=" my-12">
+        <Marquee pauseOnHover={true}>
+          <div className="flex  flex-wrap">
+            {couponData.map((logo) => (
+              <BrandLogoShow logo={logo} key={logo._id} />
+            ))}
+          </div>
+        </Marquee>
       </div>
     </div>
   );
