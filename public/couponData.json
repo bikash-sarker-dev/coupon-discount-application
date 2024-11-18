@@ -4,7 +4,7 @@
     "brand_name": "TechStore",
     "rating": 4.5,
     "description": "Your one-stop shop for all things tech, from laptops to gadgets.",
-    "brand_logo": "https://example.com/images/techstore-logo.png",
+    "brand_logo": "https://images.vexels.com/media/users/3/260489/raw/091b15560afc92592cf93da565cec2e5-tech-store-shop-logo-template.jpg",
     "coupons": [
       {
         "coupon_code": "TECH15",
@@ -30,7 +30,7 @@
     "brand_name": "FashionHub",
     "rating": 4.2,
     "description": "Latest fashion trends at unbeatable prices.",
-    "brand_logo": "https://example.com/images/fashionhub-logo.png",
+    "brand_logo": "https://d4l6e04z43qjx.cloudfront.net/img/fashion/fashion-logo-maker-7.png",
     "coupons": [
       {
         "coupon_code": "FASHION20",
@@ -56,7 +56,7 @@
     "brand_name": "HomeGoods",
     "rating": 3.9,
     "description": "Quality home furniture and decor at great prices.",
-    "brand_logo": "https://example.com/images/homegoods-logo.png",
+    "brand_logo": "https://play-lh.googleusercontent.com/pFtJU3tHkbb2zPDYoAj7SO0HL83ixy03sBvlAG4i5TUg71YXUFwNRdjmbaH4Ua8svJI=w416-h235-rw",
     "coupons": [
       {
         "coupon_code": "HOME10",
@@ -82,7 +82,7 @@
     "brand_name": "BookWorld",
     "rating": 4.7,
     "description": "All your favorite books and authors in one place.",
-    "brand_logo": "https://example.com/images/bookworld-logo.png",
+    "brand_logo": "https://i0.wp.com/bookworldrecords.com/wp-content/uploads/2021/12/cropped-269945884_101222729106787_8563753178123722863_n.png?resize=1024%2C534&ssl=1",
     "coupons": [
       {
         "coupon_code": "BOOK20",
@@ -108,7 +108,7 @@
     "brand_name": "BeautyBay",
     "rating": 4.8,
     "description": "Top beauty products and skincare essentials.",
-    "brand_logo": "https://example.com/images/beautybay-logo.png",
+    "brand_logo": "https://linktr.ee/og/image/liyahsbeautybay.jpg",
     "coupons": [
       {
         "coupon_code": "BEAUTY15",
@@ -134,7 +134,7 @@
     "brand_name": "SportsMax",
     "rating": 4.3,
     "description": "Sporting goods and fitness equipment for all levels.",
-    "brand_logo": "https://example.com/images/sportsmax-logo.png",
+    "brand_logo": "https://jamaicaesportsleague.com/wp-content/uploads/2022/05/SportsMax-Logo.png",
     "coupons": [
       {
         "coupon_code": "SPORTS30",
@@ -160,7 +160,7 @@
     "brand_name": "GourmetDelights",
     "rating": 4.6,
     "description": "Delicious gourmet foods delivered to your door.",
-    "brand_logo": "https://example.com/images/gourmetdelights-logo.png",
+    "brand_logo": "https://cdn.shopify.com/s/files/1/0083/1986/0821/files/logo.png?height=628&pad_color=fff&v=1613777014&width=1200",
     "coupons": [
       {
         "coupon_code": "DELIGHT25",
@@ -186,7 +186,7 @@
     "brand_name": "PetCarePlus",
     "rating": 4.4,
     "description": "High-quality pet supplies and accessories.",
-    "brand_logo": "https://example.com/images/petcareplus-logo.png",
+    "brand_logo": "https://petcareplusshop.com/cdn/shop/files/Brown_Abstract_Pet_Shop_Free_Logo_1.png?height=628&pad_color=fff&v=1709759777&width=1200",
     "coupons": [
       {
         "coupon_code": "PET5",
@@ -212,7 +212,7 @@
     "brand_name": "MusicWorld",
     "rating": 4.9,
     "description": "Best deals on musical instruments and equipment.",
-    "brand_logo": "https://example.com/images/musicworld-logo.png",
+    "brand_logo": "https://murlinsmusicworld.com/cdn/shop/files/MMW_LOGO.png?height=628&pad_color=ffffff&v=1709326458&width=1200",
     "coupons": [
       {
         "coupon_code": "MUSIC10",
@@ -238,7 +238,7 @@
     "brand_name": "KitchenX",
     "rating": 4.1,
     "description": "Quality kitchenware and home appliances at great prices.",
-    "brand_logo": "https://example.com/images/kitchenx-logo.png",
+    "brand_logo": "https://kitchenxpk.com/cdn/shop/files/kithen_x_lo_16by7.png?height=628&pad_color=ffffff&v=1715586602&width=1200",
     "coupons": [
       {
         "coupon_code": "KITCHEN15",

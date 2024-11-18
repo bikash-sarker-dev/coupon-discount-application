@@ -5,7 +5,7 @@ import NavItem from "./NavItem";
 
 const Navbar = () => {
   return (
-    <div className="navbar bg-base-100 max-w-7xl mx-auto">
+    <div className="navbar bg-base-100 max-w-7xl mx-auto py-5">
       <div className="navbar-start">
         <div className="dropdown">
           <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -41,10 +41,10 @@ const Navbar = () => {
         </ul>
       </div>
       <div className="navbar-end space-x-4">
-        <Link to="/login" className="btn btn-accent ">
+        <Link to="/login" className="btn btn-neutral ">
           login
         </Link>
-        <Link to="/register" className="btn btn-accent">
+        <Link to="/register" className="btn btn-neutral">
           Register
         </Link>
       </div>
