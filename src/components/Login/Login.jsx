@@ -63,7 +63,7 @@ const Login = () => {
             </button>
           </div>
           <div>
-            <p className="text-gray-600 text-center mt-2">
+            <p className="text-gray-600 text-center mt-2 pb-3">
               New User ?{" "}
               <Link
                 className="font-semibold underline text-blue-400"

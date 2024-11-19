@@ -63,20 +63,23 @@ const RegisterForm = () => {
           <button className="btn btn-neutral">Register</button>
         </div>
         <div className="divider">OR</div>
-        <div className="space-y-3">
-          <button className="btn btn-block btn-sm h-10 bg-transparent">
+        <div className=" flex gap-4">
+          <button className="btn  btn-sm h-10 bg-transparent">
             <FcGoogle className="text-xl" />
             Sign up with Google
           </button>
-          <button className="btn btn-block btn-sm h-10 bg-transparent ">
+          <button className="btn  btn-sm h-10 bg-transparent ">
             <FaGithub className="text-xl" />
             Sign up with Github
           </button>
         </div>
         <div>
-          <p className="text-gray-600 text-center mt-2">
+          <p className="text-gray-600 text-center mt-2 pb-3">
             Already have account?{" "}
-            <Link className="font-semibold underline text-blue-400" to="/login">
+            <Link
+              className="font-semibold underline text-blue-400 "
+              to="/login"
+            >
               LOGIN HERE
             </Link>{" "}
           </p>
