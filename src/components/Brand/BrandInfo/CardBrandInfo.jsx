@@ -1,7 +1,11 @@
+import { useContext } from "react";
 import { Link } from "react-router-dom";
+import { AuthContext } from "../../../auth/AuthProvider";
 import RatingStar from "../rating/RatingStar";
 
 const CardBrandInfo = ({ information }) => {
+  const name = useContext(AuthContext);
+
   const {
     _id,
     brand_logo,

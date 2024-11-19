@@ -1,16 +1,64 @@
-import React from "react";
+import { updateProfile } from "firebase/auth";
+import { useContext } from "react";
 import { FaGithub } from "react-icons/fa";
 import { FcGoogle } from "react-icons/fc";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
+import { toast } from "react-toastify";
+import { AuthContext } from "../../auth/AuthProvider";
 
 const RegisterForm = () => {
+  const { registerAccount, setUser } = useContext(AuthContext);
+
+  const navigate = useNavigate();
+
+  const handleRegisterSubmit = (e) => {
+    e.preventDefault();
+    let formValue = new FormData(e.target);
+    let userName = formValue.get("username");
+    let email = formValue.get("email");
+    let photo = formValue.get("photo");
+    let password = formValue.get("password");
+
+    let upperCase = /^(?=.*[A-Z])/;
+    let lowerCase = /^(?=.*[a-z])/;
+
+    if (password.length < 6) {
+      return toast.warn("The password length must be at least 6 character");
+    } else if (upperCase.test(password) === false) {
+      return toast.warn("Must have an Uppercase letter in the password");
+    } else if (lowerCase.test(password) === false) {
+      return toast.warn("Must have a Lowercase letter in the password");
+    }
+
+    // firebase register function working
+    registerAccount(email, password)
+      .then((response) => {
+        let user = response.user;
+        // profile update function working
+        updateProfile(user, {
+          displayName: userName,
+          photoURL: photo,
+        })
+          .then((result) => {
+            navigate("/");
+          })
+          .catch((err) => {
+            console.log(err.message);
+          });
+        setUser(user);
+      })
+      .catch((error) => {
+        const errorMessage = error.message;
+        toast.error(errorMessage);
+      });
+  };
   return (
     <div className="card bg-base-100 w-full max-w-md  shrink-0 shadow-2xl">
       <div className="p-8 pb-0">
         <h4 className="text-gray-400">LET'S GET YOU STARTED</h4>
         <h2 className="font-semibold text-2xl">Create an Account</h2>
       </div>
-      <form className="card-body py-3">
+      <form onSubmit={handleRegisterSubmit} className="card-body py-3">
         <div className="form-control">
           <label className="label">
             <span className="label-text">User Name</span>
