@@ -1,9 +1,27 @@
-import React from "react";
+import { useContext } from "react";
 import { Link } from "react-router-dom";
 import Logo from "../../assets/images/couponLogo.png";
+import { AuthContext } from "../../auth/AuthProvider";
+import LoadingPage from "../../pages/LoadingPage";
 import NavItem from "./NavItem";
 
 const Navbar = () => {
+  const { user, loader, logOut } = useContext(AuthContext);
+  if (loader) {
+    return <LoadingPage />;
+  }
+  const { email, displayName, photoURL } = user || {};
+
+  const handleLogOut = () => {
+    logOut()
+      .then(() => {
+        console.log("logout");
+      })
+      .catch((error) => {
+        console.log(error);
+      });
+  };
+
   return (
     <div className="navbar bg-base-100 max-w-7xl mx-auto py-5">
       <div className="navbar-start">
@@ -40,13 +58,33 @@ const Navbar = () => {
           <NavItem />
         </ul>
       </div>
-      <div className="navbar-end space-x-4">
-        <Link to="/login" className="btn btn-neutral ">
-          login
-        </Link>
-        <Link to="/register" className="btn btn-neutral">
-          Register
-        </Link>
+
+      <div className="navbar-end ">
+        {user ? (
+          <div className="space-x-3">
+            <div className="flex items-center gap-3">
+              <span className="text-[10px]">{email}</span>
+              <img
+                className="w-12 h-12 rounded-full  object-cover border-2 border-green-500"
+                src={photoURL}
+                alt=""
+              />
+
+              <button onClick={handleLogOut} className="btn btn-neutral">
+                LogOut
+              </button>
+            </div>
+          </div>
+        ) : (
+          <div className="space-x-4">
+            <Link to="/login" className="btn btn-neutral ">
+              login
+            </Link>
+            <Link to="/register" className="btn btn-neutral">
+              Register
+            </Link>
+          </div>
+        )}
       </div>
     </div>
   );

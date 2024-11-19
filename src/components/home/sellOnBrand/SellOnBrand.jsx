@@ -5,7 +5,7 @@ import SellCart from "./SellCart";
 const SellOnBrand = () => {
   const couponData = useLoaderData();
   let userTrueCoupon = couponData.filter((isTrue) => isTrue.isSaleOn === true);
-  console.log(userTrueCoupon);
+
   return (
     <div>
       <div className="head text-center">

@@ -2,7 +2,7 @@ import React from "react";
 
 const SellCart = ({ couponCard }) => {
   const { brand_logo, brand_name, coupons, category } = couponCard;
-  console.log(category);
+
   return (
     <div className="card bg-base-100  shadow-xl border">
       <figure className="max-w-72 rounded-none p-5 pt-7 mx-auto ">
