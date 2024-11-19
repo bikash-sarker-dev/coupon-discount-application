@@ -2,6 +2,7 @@ import { createBrowserRouter } from "react-router-dom";
 import RootLayout from "../layouts/RootLayout";
 import AboutDevPage from "../pages/AboutDevPage";
 import BrandPage from "../pages/BrandPage";
+import DetailsBrandPage from "../pages/DetailsBrandPage";
 import HomePage from "../pages/HomePage";
 import LoginPage from "../pages/LoginPage";
 import MyProfilePage from "../pages/MyProfilePage";
@@ -20,6 +21,11 @@ const router = createBrowserRouter([
       {
         path: "/brand",
         element: <BrandPage />,
+        loader: () => fetch("/couponData.json"),
+      },
+      {
+        path: "brand/:userId",
+        element: <DetailsBrandPage />,
         loader: () => fetch("/couponData.json"),
       },
       {

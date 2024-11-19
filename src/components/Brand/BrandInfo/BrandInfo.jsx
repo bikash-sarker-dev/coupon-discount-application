@@ -4,13 +4,17 @@ import CardBrandInfo from "./CardBrandInfo";
 
 const BrandInfo = () => {
   const info = useLoaderData();
-  console.log(info);
+
   return (
     <div className="my-8">
-      <h2 className="text-3xl text-gray-800 font-bold">
+      <h2 className="text-3xl text-gray-800 font-bold mb-10 ">
         Coupon Card Information{" "}
       </h2>
-      <CardBrandInfo />
+      <div>
+        {info.map((infoItem) => (
+          <CardBrandInfo key={infoItem._id} information={infoItem} />
+        ))}
+      </div>
     </div>
   );
 };

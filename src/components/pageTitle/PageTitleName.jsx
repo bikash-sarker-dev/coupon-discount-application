@@ -1,9 +1,17 @@
 import React from "react";
-import { useLocation } from "react-router-dom";
+import { useLocation, useParams } from "react-router-dom";
 
 const PageTitleName = () => {
-  const pra = useLocation();
-  let title = pra.pathname.slice(1);
+  const loc = useLocation();
+  const { userId } = useParams();
+  console.log(userId);
+
+  let title;
+  if (userId) {
+    title = "Brand Details";
+  } else {
+    title = loc.pathname.slice(1);
+  }
 
   return (
     <div
