@@ -1,7 +1,12 @@
 import React from "react";
+import Login from "../components/Login/Login";
 
 const LoginPage = () => {
-  return <div>LoginPage</div>;
+  return (
+    <section>
+      <Login />
+    </section>
+  );
 };
 
 export default LoginPage;
