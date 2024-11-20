@@ -3,6 +3,7 @@ import RootLayout from "../layouts/RootLayout";
 import AboutDevPage from "../pages/AboutDevPage";
 import BrandPage from "../pages/BrandPage";
 import DetailsBrandPage from "../pages/DetailsBrandPage";
+import ErrorPage from "../pages/ErrorPage";
 import HomePage from "../pages/HomePage";
 import LoginPage from "../pages/LoginPage";
 import MyProfilePage from "../pages/MyProfilePage";
@@ -14,6 +15,7 @@ const router = createBrowserRouter([
   {
     path: "/",
     element: <RootLayout />,
+    errorElement: <ErrorPage />,
     children: [
       {
         path: "/",
