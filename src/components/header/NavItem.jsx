@@ -11,7 +11,7 @@ const NavItem = () => {
         <NavLink to="/brand">Brand</NavLink>
       </li>
       <li>
-        <NavLink to="/profile">My-Profile</NavLink>
+        <NavLink to="/my-profile">My-Profile</NavLink>
       </li>
       <li>
         <NavLink to="/about">About Dev</NavLink>
