@@ -108,18 +108,6 @@ const RegisterForm = () => {
             required
           />
         </div>
-        <div className="form-control">
-          <label className="label">
-            <span className="label-text">Password</span>
-          </label>
-          <input
-            type="password"
-            placeholder="password"
-            name="password"
-            className="input input-bordered"
-            required
-          />
-        </div>
         <div className="form-control relative">
           <label className="label">
             <span className="label-text">Password</span>

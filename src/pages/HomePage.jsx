@@ -1,4 +1,6 @@
-import React from "react";
+import { useContext } from "react";
+import Swal from "sweetalert2";
+import { AuthContext } from "../auth/AuthProvider";
 import CollectOffers from "../components/home/collectOffers/CollectOffers";
 import Discounts from "../components/home/discounts/Discounts";
 import HeroSlider from "../components/home/hero-slider/HeroSlider";
@@ -6,6 +8,18 @@ import SellOnBrand from "../components/home/sellOnBrand/SellOnBrand";
 import TopBrandCoupons from "../components/home/topBrand/TopBrandCoupons";
 
 const HomePage = () => {
+  const { user } = useContext(AuthContext);
+  const handleSweet = () => {
+    Swal.fire({
+      title: user?.displayName,
+      text: "welcome this website you login !",
+      icon: "success",
+    });
+  };
+  if (user && user?.email) {
+    handleSweet();
+  }
+
   return (
     <main>
       <section>

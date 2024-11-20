@@ -51,6 +51,7 @@ const router = createBrowserRouter([
         path: "/my-profile/update",
         element: <UpdateProfilePage />,
       },
+
       {
         path: "/about",
         element: <AboutDevPage />,
