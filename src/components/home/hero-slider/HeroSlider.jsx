@@ -16,15 +16,15 @@ const HeroSlider = () => {
     slidesToScroll: 1,
   };
   return (
-    <div className="h-[600px] mb-14">
+    <div className="h-[600px] mb-14 w-full">
       <Slider {...settings}>
-        <div>
+        <div className="w-full">
           <img src={slide1} className="w-full h-[600px] object-cover" />
         </div>
-        <div>
+        <div className="w-full">
           <img src={slide2} className="w-full h-[600px] object-cover" />
         </div>
-        <div>
+        <div className="w-full">
           <img src={slide3} className="w-full h-[600px] object-cover" />
         </div>
       </Slider>

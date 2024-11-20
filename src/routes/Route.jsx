@@ -7,6 +7,7 @@ import HomePage from "../pages/HomePage";
 import LoginPage from "../pages/LoginPage";
 import MyProfilePage from "../pages/MyProfilePage";
 import RegisterPage from "../pages/RegisterPage";
+import PrivateRouteBrandCoupon from "./PrivateRouteBrandCoupon";
 
 const router = createBrowserRouter([
   {
@@ -25,7 +26,11 @@ const router = createBrowserRouter([
       },
       {
         path: "brand/:userId",
-        element: <DetailsBrandPage />,
+        element: (
+          <PrivateRouteBrandCoupon>
+            <DetailsBrandPage />
+          </PrivateRouteBrandCoupon>
+        ),
         loader: () => fetch("/couponData.json"),
       },
       {

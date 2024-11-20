@@ -1,13 +1,14 @@
 import { useContext } from "react";
 import { FaGithub } from "react-icons/fa";
 import { FcGoogle } from "react-icons/fc";
-import { Link, useNavigate } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import { toast } from "react-toastify";
 import { AuthContext } from "../../auth/AuthProvider";
 
 const Login = () => {
   const { loginAccount, setUser } = useContext(AuthContext);
   const navigate = useNavigate();
+  const location = useLocation();
 
   const handleLoginSubmit = (e) => {
     e.preventDefault();
@@ -19,7 +20,7 @@ const Login = () => {
     loginAccount(email, password)
       .then((res) => {
         const user = res.user;
-        navigate("/");
+        navigate(location.state ? location.state : "/");
       })
       .catch((error) => {
         const messageError = error.message;

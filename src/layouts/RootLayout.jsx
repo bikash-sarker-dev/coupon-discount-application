@@ -1,11 +1,14 @@
-import React from "react";
+import { useContext } from "react";
 import { Outlet } from "react-router-dom";
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
+import { AuthContext } from "../auth/AuthProvider";
 import Footer from "../components/footer/Footer";
 import Navbar from "../components/header/Navbar";
+import LoadingPage from "../pages/LoadingPage";
 
 const RootLayout = () => {
+  const { loading } = useContext(AuthContext);
   return (
     <div>
       <ToastContainer
@@ -24,7 +27,7 @@ const RootLayout = () => {
       <header>
         <Navbar />
       </header>
-      <Outlet />
+      {loading ? <LoadingPage /> : <Outlet />}
       <footer>
         <Footer />
       </footer>

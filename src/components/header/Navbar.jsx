@@ -2,15 +2,10 @@ import { useContext } from "react";
 import { Link } from "react-router-dom";
 import Logo from "../../assets/images/couponLogo.png";
 import { AuthContext } from "../../auth/AuthProvider";
-import LoadingPage from "../../pages/LoadingPage";
 import NavItem from "./NavItem";
 
 const Navbar = () => {
-  const { user, loader, logOut } = useContext(AuthContext);
-  if (loader) {
-    return <LoadingPage />;
-  }
-  const { email, displayName, photoURL } = user || {};
+  const { user, logOut } = useContext(AuthContext);
 
   const handleLogOut = () => {
     logOut()
@@ -60,13 +55,13 @@ const Navbar = () => {
       </div>
 
       <div className="navbar-end ">
-        {user ? (
+        {user && user?.email ? (
           <div className="space-x-3">
             <div className="flex items-center gap-3">
-              <span className="text-[10px]">{email}</span>
+              <span className="text-[10px]">{user?.email}</span>
               <img
                 className="w-12 h-12 rounded-full  object-cover border-2 border-green-500"
-                src={photoURL}
+                src={user?.photoURL}
                 alt=""
               />
 

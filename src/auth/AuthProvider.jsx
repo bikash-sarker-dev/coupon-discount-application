@@ -30,8 +30,8 @@ const AuthProvider = ({ children }) => {
   };
 
   useEffect(() => {
-    let onChangeUser = onAuthStateChanged(auth, (user) => {
-      setUser(user);
+    let onChangeUser = onAuthStateChanged(auth, (currentUser) => {
+      setUser(currentUser);
       setLoading(false);
     });
 
