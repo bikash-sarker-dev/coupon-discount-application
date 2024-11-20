@@ -71,6 +71,13 @@ const DetailsBrandPage = () => {
                 <Coupons key={i} coupon={coupon} />
               ))}
             </div>
+            <Link
+              to="/brand"
+              target="_bland"
+              className="btn btn-info mt-5 px-8"
+            >
+              Use Now
+            </Link>
           </div>
         </div>
       </section>
