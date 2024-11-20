@@ -1,4 +1,5 @@
 import { useContext } from "react";
+import { Link } from "react-router-dom";
 import { AuthContext } from "../../auth/AuthProvider";
 
 const ProfileCard = () => {
@@ -14,10 +15,28 @@ const ProfileCard = () => {
           />
         </figure>
         <div className="card-body">
-          <h2 className="card-title">{user?.displayName}</h2>
-          <p>{user?.email}</p>
+          <div>
+            <h2 className="card-title">
+              {" "}
+              UserName:{" "}
+              <span className="font-medium text-gray-600">
+                {user?.displayName}
+              </span>
+            </h2>
+          </div>
+
+          <div>
+            <h2 className="card-title"> Email: </h2>
+            <span className="font-medium text-gray-600">{user?.email}</span>
+          </div>
+
           <div className="card-actions justify-end">
-            <button className="btn btn-primary">Buy Now</button>
+            <Link
+              to="/my-profile/update"
+              className="btn  btn-neutral btn-block mt-3"
+            >
+              Edit Profile{" "}
+            </Link>
           </div>
         </div>
       </div>

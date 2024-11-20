@@ -3,10 +3,13 @@ import { Link } from "react-router-dom";
 import { toast } from "react-toastify";
 import Logo from "../../assets/images/couponLogo.png";
 import { AuthContext } from "../../auth/AuthProvider";
+import { auth } from "../../firebase/firebase.config";
 import NavItem from "./NavItem";
 
 const Navbar = () => {
   const { user, logOut } = useContext(AuthContext);
+  // console.log(user);
+  console.log(auth.currentUser);
 
   const handleLogOut = () => {
     logOut()

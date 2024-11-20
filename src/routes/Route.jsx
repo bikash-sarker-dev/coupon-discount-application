@@ -9,6 +9,7 @@ import HomePage from "../pages/HomePage";
 import LoginPage from "../pages/LoginPage";
 import MyProfilePage from "../pages/MyProfilePage";
 import RegisterPage from "../pages/RegisterPage";
+import UpdateProfilePage from "../pages/UpdateProfilePage";
 import PrivateRouteBrandCoupon from "./PrivateRouteBrandCoupon";
 import PrivateRouteMyProfile from "./PrivateRouteMyProfile";
 
@@ -45,6 +46,10 @@ const router = createBrowserRouter([
             <MyProfilePage />
           </PrivateRouteMyProfile>
         ),
+      },
+      {
+        path: "/my-profile/update",
+        element: <UpdateProfilePage />,
       },
       {
         path: "/about",

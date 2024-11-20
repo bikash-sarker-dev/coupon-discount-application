@@ -4,7 +4,6 @@ import { useLocation, useParams } from "react-router-dom";
 const PageTitleName = () => {
   const loc = useLocation();
   const { userId } = useParams();
-  console.log(userId);
 
   let title;
   if (userId) {
