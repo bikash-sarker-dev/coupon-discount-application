@@ -1,6 +1,7 @@
 import {
   createUserWithEmailAndPassword,
   onAuthStateChanged,
+  sendPasswordResetEmail,
   signInWithEmailAndPassword,
   signOut,
 } from "firebase/auth";
@@ -25,6 +26,12 @@ const AuthProvider = ({ children }) => {
     return signInWithEmailAndPassword(auth, email, password);
   };
 
+  // reset password
+  const resetPassword = (email) => {
+    setLoading(true);
+    return sendPasswordResetEmail(auth, email);
+  };
+
   const logOut = () => {
     return signOut(auth);
   };
@@ -46,7 +53,9 @@ const AuthProvider = ({ children }) => {
     registerAccount,
     loginAccount,
     loading,
+    setLoading,
     logOut,
+    resetPassword,
   };
   return (
     <AuthContext.Provider value={userAuthInfo}>{children}</AuthContext.Provider>

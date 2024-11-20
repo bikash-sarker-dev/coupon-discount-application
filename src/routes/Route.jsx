@@ -4,6 +4,7 @@ import AboutDevPage from "../pages/AboutDevPage";
 import BrandPage from "../pages/BrandPage";
 import DetailsBrandPage from "../pages/DetailsBrandPage";
 import ErrorPage from "../pages/ErrorPage";
+import ForgotPasswordPage from "../pages/ForgotPasswordPage";
 import HomePage from "../pages/HomePage";
 import LoginPage from "../pages/LoginPage";
 import MyProfilePage from "../pages/MyProfilePage";
@@ -56,6 +57,10 @@ const router = createBrowserRouter([
       {
         path: "/register",
         element: <RegisterPage />,
+      },
+      {
+        path: "/forgot-password",
+        element: <ForgotPasswordPage />,
       },
     ],
   },

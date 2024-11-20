@@ -6,7 +6,7 @@ import { toast } from "react-toastify";
 import { AuthContext } from "../../auth/AuthProvider";
 
 const Login = () => {
-  const { loginAccount, setUser } = useContext(AuthContext);
+  const { loginAccount, setUser, setLoading } = useContext(AuthContext);
   const navigate = useNavigate();
   const location = useLocation();
 
@@ -25,6 +25,7 @@ const Login = () => {
       .catch((error) => {
         const messageError = error.message;
         toast.error(messageError);
+        setLoading(false);
       });
   };
   return (
@@ -66,9 +67,12 @@ const Login = () => {
               required
             />
             <label className="label">
-              <a href="#" className="label-text-alt link link-hover">
+              <Link
+                to="/forgot-password"
+                className="label-text-alt link link-hover"
+              >
                 Forgot password?
-              </a>
+              </Link>
             </label>
           </div>
           <div className="form-control mt-6">

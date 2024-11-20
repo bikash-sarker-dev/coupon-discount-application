@@ -1,5 +1,6 @@
 import { useContext } from "react";
 import { Link } from "react-router-dom";
+import { toast } from "react-toastify";
 import Logo from "../../assets/images/couponLogo.png";
 import { AuthContext } from "../../auth/AuthProvider";
 import NavItem from "./NavItem";
@@ -10,7 +11,7 @@ const Navbar = () => {
   const handleLogOut = () => {
     logOut()
       .then(() => {
-        console.log("logout");
+        toast.success("Successfully LogOut !");
       })
       .catch((error) => {
         console.log(error);

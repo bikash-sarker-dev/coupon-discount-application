@@ -7,7 +7,7 @@ import { toast } from "react-toastify";
 import { AuthContext } from "../../auth/AuthProvider";
 
 const RegisterForm = () => {
-  const { registerAccount, setUser } = useContext(AuthContext);
+  const { registerAccount, setUser, setLoading } = useContext(AuthContext);
 
   const navigate = useNavigate();
 
@@ -50,6 +50,7 @@ const RegisterForm = () => {
       .catch((error) => {
         const errorMessage = error.message;
         toast.error(errorMessage);
+        setLoading(false);
       });
   };
   return (
