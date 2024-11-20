@@ -1,14 +1,27 @@
-import { useContext } from "react";
-import { FaGithub } from "react-icons/fa";
+import { useContext, useState } from "react";
+import { FaGithub, FaRegEye, FaRegEyeSlash } from "react-icons/fa";
 import { FcGoogle } from "react-icons/fc";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { toast } from "react-toastify";
 import { AuthContext } from "../../auth/AuthProvider";
 
 const Login = () => {
+  const [passShow, setPassShow] = useState(false);
+  const [passType, setPassType] = useState("password");
   const { loginAccount, setUser, setLoading } = useContext(AuthContext);
   const navigate = useNavigate();
   const location = useLocation();
+  let typeVale;
+
+  // password show
+  const handlePasswordShow = () => {
+    if (!passShow) {
+      setPassType("text");
+    } else {
+      setPassType("password");
+    }
+    setPassShow(!passShow);
+  };
 
   const handleLoginSubmit = (e) => {
     e.preventDefault();
@@ -55,12 +68,24 @@ const Login = () => {
             />
           </div>
 
-          <div className="form-control">
+          <div className="form-control relative">
             <label className="label">
               <span className="label-text">Password</span>
             </label>
+            <label
+              onClick={handlePasswordShow}
+              className="label absolute right-3 inset-y-0 cursor-pointer"
+            >
+              <span className="label-text">
+                {passShow ? (
+                  <FaRegEye className="text-xl " />
+                ) : (
+                  <FaRegEyeSlash className="text-xl " />
+                )}
+              </span>
+            </label>
             <input
-              type="password"
+              type={passType}
               placeholder="password"
               name="password"
               className="input input-bordered"
