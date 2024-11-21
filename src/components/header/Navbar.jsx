@@ -57,7 +57,7 @@ const Navbar = () => {
             <NavItem />
           </ul>
         </div>
-        <Link to="/" className="btn btn-ghost text-xl hidden sm:block">
+        <Link to="/" className=" text-xl hidden sm:block">
           <img className="w-12" src={Logo} alt="project logo image" />
         </Link>
       </div>

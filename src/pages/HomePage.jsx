@@ -6,7 +6,7 @@ import Swal from "sweetalert2";
 import { AuthContext } from "../auth/AuthProvider";
 import CollectOffers from "../components/home/collectOffers/CollectOffers";
 import Discounts from "../components/home/discounts/Discounts";
-import HeroSlider from "../components/home/hero-slider/HeroSlider";
+import HeroSlider2 from "../components/home/hero-slider/HeroSlider2";
 import SellOnBrand from "../components/home/sellOnBrand/SellOnBrand";
 import TopBrandCoupons from "../components/home/topBrand/TopBrandCoupons";
 
@@ -33,7 +33,7 @@ const HomePage = () => {
         <title>Coupon | Home</title>
       </Helmet>
       <section>
-        <HeroSlider />
+        <HeroSlider2 />
       </section>
       <section className="max-w-7xl mx-auto my-24 md:my-32 ">
         <TopBrandCoupons />
