@@ -1,4 +1,5 @@
 import React from "react";
+import { Helmet } from "react-helmet-async";
 import { Link, useLoaderData, useParams } from "react-router-dom";
 import RatingStar from "../components/Brand/rating/RatingStar";
 import Coupons from "../components/details/Coupons";
@@ -26,6 +27,9 @@ const DetailsBrandPage = () => {
 
   return (
     <>
+      <Helmet>
+        <title>Coupon | Details</title>
+      </Helmet>
       <PageTitleName />
       <section className="max-w-7xl mx-auto my-32">
         <div className="md:flex gap-6">

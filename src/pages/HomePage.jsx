@@ -1,4 +1,6 @@
 import { useContext } from "react";
+
+import { Helmet } from "react-helmet-async";
 import { useLocation } from "react-router-dom";
 import Swal from "sweetalert2";
 import { AuthContext } from "../auth/AuthProvider";
@@ -25,13 +27,16 @@ const HomePage = () => {
 
   return (
     <main>
+      <Helmet>
+        <title>Coupon | Home</title>
+      </Helmet>
       <section>
         <HeroSlider />
       </section>
-      <section className="max-w-7xl mx-auto my-24 md:my-32 px-3">
+      <section className="max-w-7xl mx-auto my-24 md:my-32 ">
         <TopBrandCoupons />
       </section>
-      <section className="max-w-7xl mx-auto my-24 md:my-32 px-3">
+      <section className="max-w-7xl mx-auto my-24 md:my-32 px-3 lg:px-0">
         <SellOnBrand />
       </section>
       <section
@@ -39,11 +44,11 @@ const HomePage = () => {
           backgroundColor: "rgba(0,0,0,0.8)",
           backgroundImage: `url("./bg-sction.jpg")`,
         }}
-        className="my-24 md:my-32 bg-blend-overlay bg-center bg-fixed px-3"
+        className="my-24 md:my-32 bg-blend-overlay bg-center bg-fixed px-3 lg:px-0"
       >
         <CollectOffers />
       </section>
-      <section className="max-w-7xl mx-auto my-24 md:my-32 px-3">
+      <section className="max-w-7xl mx-auto my-24 md:my-32 px-3 lg:px-0">
         <Discounts />
       </section>
     </main>

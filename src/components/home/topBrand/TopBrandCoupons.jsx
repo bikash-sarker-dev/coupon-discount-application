@@ -8,7 +8,7 @@ const TopBrandCoupons = () => {
 
   return (
     <div>
-      <div className="head text-center">
+      <div className="head text-center px-2">
         <h2 className="font-bold text-3xl md:text-4xl my-3">
           Top Brand Coupons
         </h2>

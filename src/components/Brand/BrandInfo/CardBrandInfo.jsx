@@ -27,7 +27,10 @@ const CardBrandInfo = ({ information }) => {
       <div className="sm:w-3/5">
         <h2 className="text-2xl font-bold">{brand_name}</h2>
         <p className="text-gray-600">{description}</p>
-        <Link to={`/brand/${_id}`} className="btn btn-neutral my-3">
+        <Link
+          to={isSaleOn ? `/brand/${_id}` : "/"}
+          className="btn btn-neutral my-3"
+        >
           {" "}
           {isSaleOn ? "View Coupons" : "sale is on"}
         </Link>
