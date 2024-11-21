@@ -62,7 +62,13 @@ const RegisterForm = () => {
       })
       .catch((error) => {
         const errorMessage = error.message;
-        toast.error(errorMessage);
+
+        if (errorMessage.includes("auth/email-already-in-use")) {
+          toast.error(
+            " Your Email already in use in website . Please new email address again try !"
+          );
+        }
+
         setLoading(false);
       });
   };

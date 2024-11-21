@@ -15,6 +15,8 @@ export const AuthContext = createContext();
 const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(null);
   const [loading, setLoading] = useState(true);
+  const [isImg, setIsImg] = useState(false);
+
   const provider = new GoogleAuthProvider();
 
   const registerAccount = (email, password) => {
@@ -63,6 +65,8 @@ const AuthProvider = ({ children }) => {
     logOut,
     resetPassword,
     googleSignUp,
+    setIsImg,
+    isImg,
   };
   return (
     <AuthContext.Provider value={userAuthInfo}>{children}</AuthContext.Provider>

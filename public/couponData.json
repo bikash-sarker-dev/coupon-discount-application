@@ -27,10 +27,10 @@
   },
   {
     "_id": "098f6bcd4621d373cade4e832627b4f6",
-    "brand_name": "FashionHub",
+    "brand_name": "Daraz",
     "rating": 4.2,
     "description": "Latest fashion trends at unbeatable prices.",
-    "brand_logo": "https://d4l6e04z43qjx.cloudfront.net/img/fashion/fashion-logo-maker-7.png",
+    "brand_logo": "https://en.orthosongbad.com/wp-content/uploads/2024/02/New-Project-2024-02-27T155900.439.jpg",
     "coupons": [
       {
         "coupon_code": "FASHION20",
@@ -47,7 +47,7 @@
         "coupon_type": "BOGO"
       }
     ],
-    "shop_link": "https://www.fashionhub.com",
+    "shop_link": "https://www.daraz.com.bd/",
     "category": "Fashion",
     "isSaleOn": true
   },
@@ -79,10 +79,10 @@
   },
   {
     "_id": "e4d909c290d0fb1ca068ffaddf22cbd0",
-    "brand_name": "BookWorld",
+    "brand_name": "Rokomari ",
     "rating": 4.7,
     "description": "All your favorite books and authors in one place.",
-    "brand_logo": "https://i0.wp.com/bookworldrecords.com/wp-content/uploads/2021/12/cropped-269945884_101222729106787_8563753178123722863_n.png?resize=1024%2C534&ssl=1",
+    "brand_logo": "https://adsofbd.com/wp-content/uploads/2020/04/Rokomari-Logo-Vector-eps-png.png",
     "coupons": [
       {
         "coupon_code": "BOOK20",
@@ -99,16 +99,16 @@
         "coupon_type": "Percentage"
       }
     ],
-    "shop_link": "https://www.bookworld.com",
+    "shop_link": "https://www.rokomari.com",
     "category": "Books",
     "isSaleOn": true
   },
   {
     "_id": "c81e728d9d4c2f636f067f89cc14862c",
-    "brand_name": "BeautyBay",
+    "brand_name": "Chaldal",
     "rating": 4.8,
     "description": "Top beauty products and skincare essentials.",
-    "brand_logo": "https://linktr.ee/og/image/liyahsbeautybay.jpg",
+    "brand_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt9WzBW9szUua2wFWdaQ0tYuxZzWPtapKKMA&s",
     "coupons": [
       {
         "coupon_code": "BEAUTY15",
@@ -125,7 +125,7 @@
         "coupon_type": "Percentage"
       }
     ],
-    "shop_link": "https://www.beautybay.com",
+    "shop_link": "https://chaldal.com",
     "category": "Beauty & Cosmetics",
     "isSaleOn": true
   },
@@ -158,10 +158,10 @@
   },
   {
     "_id": "e6a2e7db2d8b5b4dfbcf104ad92a1f23",
-    "brand_name": "GourmetDelights",
+    "brand_name": "Foodpanda",
     "rating": 4.6,
     "description": "Delicious gourmet foods delivered to your door.",
-    "brand_logo": "https://cdn.shopify.com/s/files/1/0083/1986/0821/files/logo.png?height=628&pad_color=fff&v=1613777014&width=1200",
+    "brand_logo": "https://basis.org.bd/public/img/company_photo/thumb/1636544536255383785_265386862210997_3615627454017921533_n.jpg",
     "coupons": [
       {
         "coupon_code": "DELIGHT25",
@@ -178,7 +178,7 @@
         "coupon_type": "Shipping"
       }
     ],
-    "shop_link": "https://www.gourmetdelights.com",
+    "shop_link": "https://www.foodpanda.com.bd/",
     "category": "Food & Beverages",
     "isSaleOn": true
   },

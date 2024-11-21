@@ -23,7 +23,7 @@ const ForgotPasswordPage = () => {
   };
 
   return (
-    <div className="my-32 ">
+    <div className="my-32 lg:my-72  ">
       <div className="card bg-base-100 w-full max-w-sm mx-auto shrink-0 shadow-2xl">
         <h2 className="text-3xl font-semibold text-center pt-8">
           Forgot Password

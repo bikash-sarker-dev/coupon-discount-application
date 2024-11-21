@@ -21,6 +21,8 @@ const HomePage = () => {
       icon: "success",
     });
   };
+  // console.log(location.state.success);
+
   if (location?.state?.success) {
     handleSweet();
   }

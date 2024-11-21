@@ -29,7 +29,6 @@ const Login = () => {
     let formValue = new FormData(e.target);
     let email = formValue.get("email");
     let password = formValue.get("password");
-    console.log({ email, password });
 
     loginAccount(email, password)
       .then((res) => {
@@ -40,7 +39,9 @@ const Login = () => {
       })
       .catch((error) => {
         const messageError = error.message;
-        toast.error(messageError);
+        if (messageError.includes("auth/invalid-credential")) {
+          toast.error("Email or password not mach !");
+        }
         setLoading(false);
       });
   };

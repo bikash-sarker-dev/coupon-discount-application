@@ -5,7 +5,7 @@ import { useNavigate } from "react-router-dom";
 import { AuthContext } from "../auth/AuthProvider";
 
 const UpdateProfilePage = () => {
-  const { user, setUser, setLoading } = useContext(AuthContext);
+  const { user, setUser, setLoading, setIsImg } = useContext(AuthContext);
   const [userName, setUserName] = useState(user?.displayName);
   const [photoUrl, setPhotoUrl] = useState(user?.photoURL);
 
@@ -20,6 +20,7 @@ const UpdateProfilePage = () => {
   };
 
   const handleProfileUpdate = (e) => {
+    setIsImg(false);
     e.preventDefault();
     updateProfile(user, {
       displayName: userName,
@@ -30,6 +31,7 @@ const UpdateProfilePage = () => {
         console.log(user);
         setUser(user);
         navigate("/my-profile");
+        setIsImg(true);
       })
       .catch((error) => {
         console.log(error.message);
