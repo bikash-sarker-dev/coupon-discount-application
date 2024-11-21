@@ -1,15 +1,14 @@
-import { useContext } from "react";
+import { useContext, useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { toast } from "react-toastify";
 import Logo from "../../assets/images/couponLogo.png";
 import { AuthContext } from "../../auth/AuthProvider";
-import { auth } from "../../firebase/firebase.config";
 import NavItem from "./NavItem";
 
 const Navbar = () => {
+  const [scroll, setScroll] = useState(false);
+
   const { user, logOut } = useContext(AuthContext);
-  // console.log(user);
-  console.log(auth.currentUser);
 
   const handleLogOut = () => {
     logOut()
@@ -21,8 +20,18 @@ const Navbar = () => {
       });
   };
 
+  useEffect(() => {
+    window.addEventListener("scroll", () => {
+      setScroll(window.scrollY > 5);
+    });
+  });
+
   return (
-    <div className="navbar bg-base-100 max-w-7xl mx-auto py-5 ">
+    <div
+      className={`${
+        scroll ? "sticky w-full bg-slate-400" : "max-w-7xl"
+      } navbar bg-base-100  mx-auto py-5 `}
+    >
       <div className="navbar-start">
         <div className="dropdown">
           <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">

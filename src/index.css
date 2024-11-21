@@ -10,3 +10,14 @@ body {
   width: 100vw;
   overflow-x: hidden;
 }
+
+.sticky {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  animation-duration: 0.7s;
+  animation-name: fadeInDown;
+  animation-timing-function: ease-out;
+  z-index: 999;
+  border-bottom: 1px solid #ccc;
+}

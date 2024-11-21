@@ -19,7 +19,7 @@ const CardBrandInfo = ({ information }) => {
   return (
     <div
       data-aos="fade-up"
-      data-aos-duration="3000"
+      data-aos-duration="2000"
       className=" sm:flex gap-7 border rounded-xl p-5 items-center my-5"
     >
       <div className="sm:w-1/5">

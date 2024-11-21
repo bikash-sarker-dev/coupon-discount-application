@@ -5,7 +5,7 @@ const CardDiscount = ({ discount }) => {
   return (
     <div
       data-aos="fade-up"
-      data-aos-duration="3000"
+      data-aos-duration="2000"
       className="card bg-base-100 border"
     >
       <div className="card-body">

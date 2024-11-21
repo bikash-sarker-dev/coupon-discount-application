@@ -8,7 +8,7 @@ const CollectOffers = () => {
       </h2>
       <p
         data-aos="fade-up"
-        data-aos-duration="3000"
+        data-aos-duration="2000"
         className=" max-w-2xl mx-auto text-gray-200 my-4 leading-8"
       >
         The save time and energy to grab the ultimate saving on fashion,

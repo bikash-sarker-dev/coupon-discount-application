@@ -6,7 +6,7 @@ const SellCart = ({ couponCard }) => {
   return (
     <div
       data-aos="fade-up"
-      data-aos-duration="3000"
+      data-aos-duration="2000"
       className="card bg-base-100  shadow-xl border"
     >
       <figure className="max-w-72 rounded-none p-5 pt-7 sm:mx-auto ">

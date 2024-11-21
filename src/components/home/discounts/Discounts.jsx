@@ -6,7 +6,7 @@ const Discounts = () => {
   const couponData = useLoaderData();
 
   return (
-    <div data-aos="fade-up" data-aos-duration="3000">
+    <div data-aos="fade-up" data-aos-duration="2000">
       <div className="head text-center">
         <h2 className="font-bold text-4xl my-3">Discounts</h2>
         <p className="text-gray-500 max-w-xl mx-auto my-2">
