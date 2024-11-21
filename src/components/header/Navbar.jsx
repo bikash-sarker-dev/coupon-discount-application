@@ -1,5 +1,5 @@
 import { useContext, useEffect, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { toast } from "react-toastify";
 import Logo from "../../assets/images/couponLogo.png";
 import { AuthContext } from "../../auth/AuthProvider";
@@ -7,10 +7,12 @@ import NavItem from "./NavItem";
 
 const Navbar = () => {
   const [scroll, setScroll] = useState(false);
+  const location = useLocation();
 
   const { user, logOut } = useContext(AuthContext);
 
   const handleLogOut = () => {
+    location.state = { success: false };
     logOut()
       .then(() => {
         toast.success("Successfully LogOut !");
@@ -52,7 +54,7 @@ const Navbar = () => {
           </div>
           <ul
             tabIndex={0}
-            className="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow"
+            className="menu menu-sm dropdown-content bg-base-100 rounded-box z-[99999] mt-3 w-52 p-2 shadow"
           >
             <NavItem />
           </ul>
