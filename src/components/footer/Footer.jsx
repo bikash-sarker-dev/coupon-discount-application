@@ -27,7 +27,7 @@ const Footer = () => {
           <Link to="/brand" className="link link-hover">
             Brand
           </Link>
-          <Link to="/profile" className="link link-hover">
+          <Link to="/my-profile" className="link link-hover">
             My profile
           </Link>
           <Link to="/about" className="link link-hover">
