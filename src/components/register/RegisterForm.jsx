@@ -9,7 +9,8 @@ import { AuthContext } from "../../auth/AuthProvider";
 const RegisterForm = () => {
   const [passShow, setPassShow] = useState(false);
   const [passType, setPassType] = useState("password");
-  const { registerAccount, setUser, setLoading } = useContext(AuthContext);
+  const { registerAccount, setUser, setLoading, googleSignUp } =
+    useContext(AuthContext);
 
   const navigate = useNavigate();
 
@@ -52,7 +53,7 @@ const RegisterForm = () => {
           photoURL: photo,
         })
           .then((result) => {
-            navigate("/");
+            navigate("/", { state: { success: true } });
           })
           .catch((err) => {
             console.log(err.message);
@@ -65,6 +66,20 @@ const RegisterForm = () => {
         setLoading(false);
       });
   };
+
+  // google login
+  const handleGoogleLogin = () => {
+    googleSignUp()
+      .then((result) => {
+        let user = result.user;
+        setUser(user);
+        navigate("/", { state: { success: true } });
+      })
+      .catch((error) => {
+        console.log(error.message);
+      });
+  };
+
   return (
     <div className="card bg-base-100 w-full max-w-md  shrink-0 shadow-2xl">
       <div className="p-8 pb-0">
@@ -135,29 +150,29 @@ const RegisterForm = () => {
         <div className="form-control mt-6">
           <button className="btn btn-neutral">Register</button>
         </div>
-        <div className="divider">OR</div>
-        <div className=" flex gap-4">
-          <button className="btn  btn-sm h-10 bg-transparent">
-            <FcGoogle className="text-xl" />
-            Sign up with Google
-          </button>
-          <button className="btn  btn-sm h-10 bg-transparent ">
-            <FaGithub className="text-xl" />
-            Sign up with Github
-          </button>
-        </div>
-        <div>
-          <p className="text-gray-600 text-center mt-2 pb-3">
-            Already have account?{" "}
-            <Link
-              className="font-semibold underline text-blue-400 "
-              to="/login"
-            >
-              LOGIN HERE
-            </Link>{" "}
-          </p>
-        </div>
       </form>
+      <div className="divider px-8">OR</div>
+      <div className=" flex gap-4 justify-center">
+        <button
+          onClick={handleGoogleLogin}
+          className="btn  btn-sm h-10 bg-transparent"
+        >
+          <FcGoogle className="text-xl" />
+          Sign up with Google
+        </button>
+        <button className="btn  btn-sm h-10 bg-transparent ">
+          <FaGithub className="text-xl" />
+          Sign up with Github
+        </button>
+      </div>
+      <div>
+        <p className="text-gray-600 text-center mt-2 pb-3">
+          Already have account?{" "}
+          <Link className="font-semibold underline text-blue-400 " to="/login">
+            LOGIN HERE
+          </Link>{" "}
+        </p>
+      </div>
     </div>
   );
 };

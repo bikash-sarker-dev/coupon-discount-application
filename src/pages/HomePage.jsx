@@ -1,4 +1,5 @@
 import { useContext } from "react";
+import { useLocation } from "react-router-dom";
 import Swal from "sweetalert2";
 import { AuthContext } from "../auth/AuthProvider";
 import CollectOffers from "../components/home/collectOffers/CollectOffers";
@@ -9,6 +10,8 @@ import TopBrandCoupons from "../components/home/topBrand/TopBrandCoupons";
 
 const HomePage = () => {
   const { user } = useContext(AuthContext);
+  const location = useLocation();
+
   const handleSweet = () => {
     Swal.fire({
       title: user?.displayName,
@@ -16,7 +19,7 @@ const HomePage = () => {
       icon: "success",
     });
   };
-  if (user && user?.email) {
+  if (location?.state?.success) {
     handleSweet();
   }
 

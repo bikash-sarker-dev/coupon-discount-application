@@ -33,7 +33,9 @@ const Login = () => {
     loginAccount(email, password)
       .then((res) => {
         const user = res.user;
-        navigate(location.state ? location.state : "/");
+        navigate(location.state ? location.state : "/", {
+          state: { success: true },
+        });
       })
       .catch((error) => {
         const messageError = error.message;

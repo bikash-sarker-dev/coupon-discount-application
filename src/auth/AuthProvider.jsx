@@ -1,8 +1,10 @@
 import {
   createUserWithEmailAndPassword,
+  GoogleAuthProvider,
   onAuthStateChanged,
   sendPasswordResetEmail,
   signInWithEmailAndPassword,
+  signInWithPopup,
   signOut,
 } from "firebase/auth";
 import { createContext, useEffect, useState } from "react";
@@ -13,7 +15,7 @@ export const AuthContext = createContext();
 const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(null);
   const [loading, setLoading] = useState(true);
-  // console.log(user);
+  const provider = new GoogleAuthProvider();
 
   const registerAccount = (email, password) => {
     setLoading(true);
@@ -33,6 +35,11 @@ const AuthProvider = ({ children }) => {
 
   const logOut = () => {
     return signOut(auth);
+  };
+
+  const googleSignUp = () => {
+    setLoading(true);
+    return signInWithPopup(auth, provider);
   };
 
   useEffect(() => {
@@ -55,6 +62,7 @@ const AuthProvider = ({ children }) => {
     setLoading,
     logOut,
     resetPassword,
+    googleSignUp,
   };
   return (
     <AuthContext.Provider value={userAuthInfo}>{children}</AuthContext.Provider>
