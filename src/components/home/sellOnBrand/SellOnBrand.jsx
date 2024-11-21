@@ -7,7 +7,7 @@ const SellOnBrand = () => {
   let userTrueCoupon = couponData.filter((isTrue) => isTrue.isSaleOn === true);
 
   return (
-    <div>
+    <div data-aos="fade-up" data-aos-duration="3000">
       <div className="head text-center">
         <h2 className="font-bold text-4xl my-3">Brand ON Sell</h2>
         <p className="text-gray-500 max-w-xl mx-auto my-2">

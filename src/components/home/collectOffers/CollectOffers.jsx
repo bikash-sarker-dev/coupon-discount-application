@@ -6,7 +6,11 @@ const CollectOffers = () => {
       <h2 className="lg:text-5xl text-2xl text-white font-bold">
         Work Collect Offers
       </h2>
-      <p className=" max-w-2xl mx-auto text-gray-200 my-4 leading-8">
+      <p
+        data-aos="fade-up"
+        data-aos-duration="3000"
+        className=" max-w-2xl mx-auto text-gray-200 my-4 leading-8"
+      >
         The save time and energy to grab the ultimate saving on fashion,
         electronics, Books, Beauty $ Cosmetics, food & Beverages, pet Supplies,
         Home $ kitchen . Your can always count on us for the latest updates from

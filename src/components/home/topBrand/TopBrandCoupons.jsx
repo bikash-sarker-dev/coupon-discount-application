@@ -7,7 +7,7 @@ const TopBrandCoupons = () => {
   const couponData = useLoaderData();
 
   return (
-    <div>
+    <div data-aos="fade-up" data-aos-duration="3000">
       <div className="head text-center px-2">
         <h2 className="font-bold text-3xl md:text-4xl my-3">
           Top Brand Coupons

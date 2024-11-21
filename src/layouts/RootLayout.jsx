@@ -1,3 +1,5 @@
+import AOS from "aos";
+import "aos/dist/aos.css";
 import { useContext } from "react";
 import { Outlet } from "react-router-dom";
 import { ToastContainer } from "react-toastify";
@@ -9,6 +11,7 @@ import LoadingPage from "../pages/LoadingPage";
 
 const RootLayout = () => {
   const { loading } = useContext(AuthContext);
+  AOS.init();
   return (
     <div>
       <ToastContainer
