@@ -8,7 +8,7 @@ const Register = () => {
         backgroundImage: `url('./registerBg.jpg')`,
         backgroundColor: "rgba(0,0,0,0.8)",
       }}
-      className="flex justify-center items-center h-screen bg-no-repeat bg-cover bg-blend-overlay py-10 bg-bottom"
+      className="flex justify-center items-center lg:h-screen bg-no-repeat bg-cover bg-blend-overlay py-10 bg-bottom px-3"
     >
       <RegisterForm />
     </div>

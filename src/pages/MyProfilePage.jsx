@@ -6,7 +6,7 @@ const MyProfilePage = () => {
   return (
     <div>
       <PageTitleName />
-      <section className="max-w-7xl mx-auto">
+      <section className="max-w-7xl mx-auto px-3 lg:px-0">
         <ProfileCard />
       </section>
     </div>

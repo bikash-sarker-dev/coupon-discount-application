@@ -22,7 +22,7 @@ const Navbar = () => {
   };
 
   return (
-    <div className="navbar bg-base-100 max-w-7xl mx-auto py-5">
+    <div className="navbar bg-base-100 max-w-7xl mx-auto py-5 ">
       <div className="navbar-start">
         <div className="dropdown">
           <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -48,7 +48,7 @@ const Navbar = () => {
             <NavItem />
           </ul>
         </div>
-        <Link to="/" className="btn btn-ghost text-xl">
+        <Link to="/" className="btn btn-ghost text-xl hidden sm:block">
           <img className="w-12" src={Logo} alt="project logo image" />
         </Link>
       </div>
@@ -62,24 +62,27 @@ const Navbar = () => {
         {user && user?.email ? (
           <div className="space-x-3">
             <div className="flex items-center gap-3">
-              <span className="text-[10px]">{user?.email}</span>
+              <span className="text-[10px] hidden md:block">{user?.email}</span>
               <img
                 className="w-12 h-12 rounded-full  object-cover border-2 border-green-500"
                 src={user?.photoURL}
                 alt=""
               />
 
-              <button onClick={handleLogOut} className="btn btn-neutral">
+              <button
+                onClick={handleLogOut}
+                className="btn btn-neutral btn-sm md:btn-md"
+              >
                 LogOut
               </button>
             </div>
           </div>
         ) : (
-          <div className="space-x-4">
-            <Link to="/login" className="btn btn-neutral ">
+          <div className="space-x-1 sm:space-x-3">
+            <Link to="/login" className="btn btn-neutral  btn-sm md:btn-md">
               login
             </Link>
-            <Link to="/register" className="btn btn-neutral">
+            <Link to="/register" className="btn btn-neutral btn-sm md:btn-md">
               Register
             </Link>
           </div>

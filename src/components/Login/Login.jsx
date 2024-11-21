@@ -8,7 +8,8 @@ import { AuthContext } from "../../auth/AuthProvider";
 const Login = () => {
   const [passShow, setPassShow] = useState(false);
   const [passType, setPassType] = useState("password");
-  const { loginAccount, setUser, setLoading } = useContext(AuthContext);
+  const { loginAccount, setUser, setLoading, googleSignUp } =
+    useContext(AuthContext);
   const navigate = useNavigate();
   const location = useLocation();
   let typeVale;
@@ -43,15 +44,28 @@ const Login = () => {
         setLoading(false);
       });
   };
+  // google login
+  const handleGoogleLogin = () => {
+    googleSignUp()
+      .then((result) => {
+        let user = result.user;
+        setUser(user);
+        navigate("/", { state: { success: true } });
+      })
+      .catch((error) => {
+        console.log(error.message);
+      });
+  };
+
   return (
     <div
       style={{
         backgroundImage: `url('./pageTitleBg.jpg')`,
         backgroundColor: "rgba(0,0,0,0.8)",
       }}
-      className="flex justify-center items-center h-screen bg-no-repeat bg-cover bg-blend-overlay py-10 bg-right"
+      className="flex justify-center items-center lg:h-screen bg-no-repeat bg-cover bg-blend-overlay py-10 bg-right px-3"
     >
-      <div className="card bg-base-100 w-full max-w-md  shrink-0 shadow-2xl">
+      <div className="card bg-base-100 w-full max-w-md  shrink-0 shadow-2xl ">
         <div className="p-8 pb-0">
           <h4 className="text-gray-400">WELCOME BACK</h4>
           <h2 className="font-semibold text-2xl">Log In to your Account</h2>
@@ -108,7 +122,10 @@ const Login = () => {
           <div className="divider">OR</div>
         </form>
         <div className="space-y-3 px-8">
-          <button className="btn btn-block btn-sm h-10 bg-transparent">
+          <button
+            onClick={handleGoogleLogin}
+            className="btn btn-block btn-sm h-10 bg-transparent"
+          >
             <FcGoogle className="text-xl" />
             Sign up with Google
           </button>

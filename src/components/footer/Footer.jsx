@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 const Footer = () => {
   return (
     <div className="bg-neutral text-neutral-content">
-      <div className="flex justify-between footer  p-10 max-w-7xl mx-auto">
+      <div className="md:flex justify-between footer  p-10 max-w-7xl mx-auto">
         <aside>
           {/* <svg
             width="50"

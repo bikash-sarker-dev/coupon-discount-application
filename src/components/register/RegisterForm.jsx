@@ -81,7 +81,7 @@ const RegisterForm = () => {
   };
 
   return (
-    <div className="card bg-base-100 w-full max-w-md  shrink-0 shadow-2xl">
+    <div className="card bg-base-100 w-full max-w-md  shrink-0 shadow-2xl my-10">
       <div className="p-8 pb-0">
         <h4 className="text-gray-400">LET'S GET YOU STARTED</h4>
         <h2 className="font-semibold text-2xl">Create an Account</h2>
@@ -152,7 +152,7 @@ const RegisterForm = () => {
         </div>
       </form>
       <div className="divider px-8">OR</div>
-      <div className=" flex gap-4 justify-center">
+      <div className=" sm:flex gap-4 justify-center text-center space-y-3 sm:space-y-0">
         <button
           onClick={handleGoogleLogin}
           className="btn  btn-sm h-10 bg-transparent"

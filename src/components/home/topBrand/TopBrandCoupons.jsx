@@ -9,7 +9,9 @@ const TopBrandCoupons = () => {
   return (
     <div>
       <div className="head text-center">
-        <h2 className="font-bold text-4xl my-3">Top Brand Coupons</h2>
+        <h2 className="font-bold text-3xl md:text-4xl my-3">
+          Top Brand Coupons
+        </h2>
         <p className="text-gray-500 max-w-xl mx-auto my-2">
           The brand carefree and make astounding discounts and save money . get
           your flights,smartPhone, footwear, electronics and everything anviled

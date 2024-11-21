@@ -19,7 +19,7 @@ const PageTitleName = () => {
         backgroundColor: "rgba(0,0,0,0.7)",
         backgroundSize: "100%",
       }}
-      className="bg-blend-overlay py-32"
+      className="bg-blend-overlay py-32 "
     >
       <h2 className="text-5xl font-bold capitalize text-center text-gray-200  bg-top">
         {title}

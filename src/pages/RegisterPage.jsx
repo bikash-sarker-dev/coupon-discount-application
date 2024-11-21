@@ -3,9 +3,9 @@ import Register from "../components/register/Register";
 
 const RegisterPage = () => {
   return (
-    <div>
+    <section>
       <Register />
-    </div>
+    </section>
   );
 };
 

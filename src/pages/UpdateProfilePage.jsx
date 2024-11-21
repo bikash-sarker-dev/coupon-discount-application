@@ -37,7 +37,7 @@ const UpdateProfilePage = () => {
   };
 
   return (
-    <div className="my-32">
+    <div className="my-32 px-3 md:px-0">
       <h2 className="text-3xl text-center font-semibold  my-10">
         {" "}
         Edit Your Profile

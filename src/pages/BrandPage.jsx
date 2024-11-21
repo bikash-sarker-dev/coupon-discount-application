@@ -6,7 +6,7 @@ const BrandPage = () => {
   return (
     <main>
       <PageTitleName />
-      <section className="max-w-7xl mx-auto my-32">
+      <section className="max-w-7xl mx-auto my-32 px-3 lg:px-0">
         <BrandInfo />
       </section>
     </main>

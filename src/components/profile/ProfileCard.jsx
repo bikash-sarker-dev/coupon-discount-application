@@ -14,7 +14,7 @@ const ProfileCard = () => {
             alt="Shoes"
           />
         </figure>
-        <div className="card-body">
+        <div className="card-body px-2 sm:px-10">
           <div>
             <h2 className="card-title">
               {" "}
@@ -27,7 +27,9 @@ const ProfileCard = () => {
 
           <div>
             <h2 className="card-title"> Email: </h2>
-            <span className="font-medium text-gray-600">{user?.email}</span>
+            <span className="font-medium text-gray-600 text-wrap ">
+              {user?.email}
+            </span>
           </div>
 
           <div className="card-actions justify-end">

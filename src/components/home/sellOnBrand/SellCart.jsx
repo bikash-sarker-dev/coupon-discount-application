@@ -5,7 +5,7 @@ const SellCart = ({ couponCard }) => {
 
   return (
     <div className="card bg-base-100  shadow-xl border">
-      <figure className="max-w-72 rounded-none p-5 pt-7 mx-auto ">
+      <figure className="max-w-72 rounded-none p-5 pt-7 sm:mx-auto ">
         <img className="w-full border" src={brand_logo} alt={brand_name} />
       </figure>
       <div className="card-body py-3 pb-7">
